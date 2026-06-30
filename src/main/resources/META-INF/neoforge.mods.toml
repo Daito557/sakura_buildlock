@@ -1,0 +1,23 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "sakura_buildlock"
+version = "1.0.1"
+displayName = "Sakura BuildLock"
+description = "Protege des zones de construction contre la destruction non autorisee."
+
+[[dependencies.sakura_buildlock]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.sakura_buildlock]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

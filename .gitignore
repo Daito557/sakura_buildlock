@@ -1,0 +1,6 @@
+.gradle/
+build/
+gradle-wrapper.zip
+gradle-full/
+gradle-8.10/
+run/
